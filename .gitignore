@@ -1,3 +1,6 @@
+# Local Claude Code session/tooling state — not project source
+.claude/
+
 # Nested project with its own separate git repo — not part of this backend deploy repo
 mobile/
 
