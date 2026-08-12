@@ -1,0 +1,26 @@
+# Nested project with its own separate git repo — not part of this backend deploy repo
+mobile/
+
+# Preserved reference material from the abandoned Firebase attempt — not deployed
+backend-firebase-attempt/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Env / secrets
+.env
+.env.local
+*.env.local
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
